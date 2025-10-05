@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CS — Ticket System</title>
+  <style>
+    
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      color: #000;
+    }
+
+    
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: #fff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .logo {
+      font-weight: bold;
+      font-size: 18px;
+      color: #0d0d25;
+    }
+    .logo span {
+      font-weight: normal;
+    }
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+    .nav-links li a {
+      text-decoration: none;
+      color: #000;
+      font-size: 14px;
+      transition: color 0.3s;
+    }
+    .nav-links li a:hover {
+      color: #6a11cb;
+    }
+    .btn {
+      padding: 8px 16px;
+      background: linear-gradient(45deg, #6a11cb, #2575fc);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      opacity: 0.9;
+    }
+
+    
+    .card-container {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 60px 20px;
+    }
+    .card {
+      flex: 1;
+      max-width: 300px;
+      background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+      color: #fff;
+      border-radius: 10px;
+      padding: 40px 20px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      position: relative;
+      overflow: hidden;
+    }
+    .card.green {
+      background: linear-gradient(135deg, #00c853 0%, #009688 100%);
+    }
+    .card h3 {
+      margin: 0 0 15px;
+      font-size: 18px;
+      position: relative;
+      z-index: 1;
+    }
+    .card p {
+      font-size: 40px;
+      margin: 0;
+      font-weight: bold;
+      position: relative;
+      z-index: 1;
+    }
+
+    
+    footer {
+      background: #000;
+      color: #fff;
+    }
+    .footer {
+      padding: 40px 60px;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+      gap: 30px;
+    }
+    .footer h3 {
+      margin-bottom: 15px;
+      font-size: 16px;
+    }
+    .footer p {
+      font-size: 14px;
+      line-height: 1.6;
+      color: #ccc;
+    }
+    .footer ul {
+      list-style: none;
+      padding: 0;
+    }
+    .footer ul li {
+      margin: 8px 0;
+    }
+    .footer ul li a {
+      color: #ccc;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .footer ul li a:hover {
+      color: #fff;
+    }
+    .social-links li {
+      display: flex;
+      align-items: center;
+    }
+    .social-links li span {
+      margin-left: 8px;
+    }
+    .copyright {
+      text-align: center;
+      padding: 20px;
+      border-top: 1px solid #333;
+      font-size: 13px;
+      color: #aaa;
+      background: #000;
+    }
+
+    
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+      .footer {
+        grid-template-columns: 1fr 1fr;
+      }
+      .card-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  
+  <nav class="navbar">
+    <div class="logo">CS — <span>Ticket System</span></div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">FAQ</a></li>
+      <li><a href="#">Changelog</a></li>
+      <li><a href="#">Blog</a></li>
+      <li><a href="#">Download</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <a href="#" class="btn">+ New Ticket</a>
+  </nav>
+
+  
+  <div class="card-container">
+    <div class="card">
+      <h3>In-Progress</h3>
+      <p>0</p>
+    </div>
+    <div class="card green">
+      <h3>Resolved</h3>
+      <p>0</p>
+    </div>
+  </div>
+
+  
+  <footer>
+    <div class="footer">
+      <div>
+        <h3>CS — Ticket System</h3>
+        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</p>
+      </div>
+      <div>
+        <h3>Company</h3>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Our Mission</a></li>
+          <li><a href="#">Contact Sales</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#">Products & Services</a></li>
+          <li><a href="#">Customer Stories</a></li>
+          <li><a href="#">Download Apps</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Information</h3>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Join Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Social Links</h3>
+        <ul class="social-links">
+          <li><a href="#">🌐 <span>@CS — Ticket System</span></a></li>
+          <li><a href="#">💼 <span>@CS — Ticket System</span></a></li>
+          <li><a href="#">📘 <span>@CS — Ticket System</span></a></li>
+          <li><a href="mailto:support@cst.com">✉ <span>support@cst.com</span></a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="copyright">
+      © 2025 CS — Ticket System. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
